@@ -1,0 +1,13 @@
+{
+    "name" : "Middleby SEO Optimizer",
+    "version" : "0.0.2",
+    "requires" : "3.2",
+    "tested" : "5.8.2",
+    "upgrade_notice" : "Here's why you should upgrade...",
+    "author" : "WiserSites",
+	"author_homepage" : "https://wisersites.com/",
+    "download_url" : "https://bitbucket.org/wisersites/middleby-seo-optimizer-updates/downloads/middleby-seo-optimizer_v0.0.2.zip",
+    "sections" : {
+        "description" : "Middleby SEO Optimizer is the most complete Scream Frog to Yoast Plugin integrtion for WordPress."
+    }
+}
